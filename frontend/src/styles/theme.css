@@ -1,0 +1,137 @@
+/* ========================================
+   SEVENTY5 — DESIGN TOKENS
+======================================== */
+
+:root {
+  color-scheme: light;
+
+  /* Brand */
+  --brand: #3458cf;
+  --brand-hover: #2847b5;
+  --brand-soft: #e9eeff;
+
+  /* Application */
+  --background: #f7f8fc;
+  --foreground: #171d2c;
+
+  /* Cards */
+  --card: #ffffff;
+  --card-foreground: #171d2c;
+
+  /* Popovers */
+  --popover: #ffffff;
+  --popover-foreground: #171d2c;
+
+  /* Primary */
+  --primary: #3458cf;
+  --primary-foreground: #ffffff;
+
+  /* Secondary */
+  --secondary: #eef1f7;
+  --secondary-foreground: #171d2c;
+
+  /* Muted */
+  --muted: #eef1f7;
+  --muted-foreground: #606b80;
+
+  /* Accent */
+  --accent: #e9eeff;
+  --accent-foreground: #3458cf;
+
+  /* Forms */
+  --border: #e1e6ef;
+  --input: #d8deea;
+  --ring: #3458cf;
+
+  /* Status */
+  --destructive: #bf3535;
+  --success: #116d52;
+  --success-soft: #e2f4ec;
+  --warning: #895510;
+  --warning-soft: #fff4dc;
+  --danger: #af3e39;
+  --danger-soft: #fcebea;
+
+  /* Attendance */
+  --attendance-low: #d84c47;
+  --attendance-mid: #e5a72d;
+  --attendance-high: #16966c;
+
+  /* Sidebar */
+  --sidebar: #ffffff;
+  --sidebar-foreground: #171d2c;
+  --sidebar-primary: #3458cf;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #e9eeff;
+  --sidebar-accent-foreground: #3458cf;
+  --sidebar-border: #e1e6ef;
+  --sidebar-ring: #3458cf;
+
+  /* Radius */
+  --radius: 0.75rem;
+
+  /* Shadows */
+  --shadow-card: 0 2px 8px rgb(23 29 44 / 0.04);
+  --shadow-popup: 0 12px 32px rgb(23 29 44 / 0.12);
+}
+
+/* ========================================
+   DARK MODE
+======================================== */
+
+:root.dark {
+  color-scheme: dark;
+
+  --brand: #a0b7ff;
+  --brand-hover: #b5c7ff;
+  --brand-soft: #293654;
+
+  --background: #11141b;
+  --foreground: #f3f6fd;
+
+  --card: #1b202a;
+  --card-foreground: #f3f6fd;
+
+  --popover: #1b202a;
+  --popover-foreground: #f3f6fd;
+
+  --primary: #a0b7ff;
+  --primary-foreground: #111a35;
+
+  --secondary: #282f3c;
+  --secondary-foreground: #f3f6fd;
+
+  --muted: #282f3c;
+  --muted-foreground: #aab4c8;
+
+  --accent: #293654;
+  --accent-foreground: #a0b7ff;
+
+  --border: #333b4c;
+  --input: #465168;
+  --ring: #a0b7ff;
+
+  --destructive: #ff8585;
+  --success: #76debd;
+  --success-soft: #173a31;
+  --warning: #ffca72;
+  --warning-soft: #3c311e;
+  --danger: #ffa19d;
+  --danger-soft: #43272d;
+
+  --attendance-low: #fa857c;
+  --attendance-mid: #f5c365;
+  --attendance-high: #5fd0a9;
+
+  --sidebar: #1b202a;
+  --sidebar-foreground: #f3f6fd;
+  --sidebar-primary: #a0b7ff;
+  --sidebar-primary-foreground: #111a35;
+  --sidebar-accent: #293654;
+  --sidebar-accent-foreground: #a0b7ff;
+  --sidebar-border: #333b4c;
+  --sidebar-ring: #a0b7ff;
+
+  --shadow-card: 0 2px 8px rgb(0 0 0 / 0.12);
+  --shadow-popup: 0 12px 32px rgb(0 0 0 / 0.3);
+}
